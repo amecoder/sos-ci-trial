@@ -1,0 +1,3 @@
+if [ -f .githooks/pre-push ]; then
+    exec bash .githooks/pre-push "$@"
+fi
