@@ -25,3 +25,5 @@ paths:
                     type: string
                   name:
                     type: string
+                  note:
+                    type: string

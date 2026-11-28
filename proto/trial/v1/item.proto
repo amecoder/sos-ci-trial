@@ -5,4 +5,5 @@ package trial.v1;
 message Item {
   string id = 1;
   string name = 2;
+  string note = 3;
 }
